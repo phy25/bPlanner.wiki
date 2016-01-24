@@ -8,6 +8,8 @@ When fetching and parsing data from `xskbcx.aspx`, some notes above.
 
 It seems that there is no need to modify it later.
 
+And if you wonder the differences between GET and POST, GET automatically returns the current term's lessons. POST returns the term that you specify in the params.
+
 ## Space characters
 
 Some unique space characters may appear in the table. To remove them using normal `\s` regex is not enough.
@@ -17,6 +19,10 @@ Currently I am using `/[\x{00a0}\x{200b}\s]+/u` (syntax may be different in othe
 ## Table's null row
 
 In some situations, the schedule table will generate one null row under the title row. The program should correctly ignore this (before handling it, strip spaces using regex above).
+
+## None-schedule lessons
+
+Just keep in mind that this kind exists and they still have credits. :smiley:
 
 # Schedule text
 
