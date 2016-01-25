@@ -1,6 +1,4 @@
-# Small issues
-
-When fetching and parsing data from `xskbcx.aspx`, some notes above.
+# Issues with `xskbcx.aspx`
 
 ## Viewstate
 
