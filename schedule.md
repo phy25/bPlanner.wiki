@@ -33,7 +33,7 @@ The format of the schedule text may differ in different parts of the system.
 
 But generally speaking, the system only supports "Start time + lesson length" and "Start week + duration (+ odd/even weeks)". Don't worry that one schedule is discontinuous, because this is impossible, and they will use multiple schedules to express. 
 
-> NOTE: However in terms of schedule changes, schedule may become discontinuous because they are not in the same mechanism.
+> NOTE: However in terms of schedule changes, __the weeks__ in schedule may become discontinuous because the two are not in the same mechanism. If we don't touch __the lesson length__ before merging schedule changes, the lesson length won't have discontinuous issue (like existing lesson time 3-5, cancel lesson 4), and I believe teachers won't do that.
 
 Let's see some refering regex:
 
