@@ -38,3 +38,5 @@ Original schedule in the change specification won't change because of previous c
 ## Filling missing info
 
 As schedule changes don't contain lesson category, lesson code and lesson credit, we have to fill them with original timetable's data if we need them.
+
+And sometimes you will get null location with "换" changes. It depends. If __other infomation has changed__ (like the teacher), just fill the location from the origin. However I have seen teachers who use "换" to remove location infomation only, to remind students go to the lab rather than return to the previous classroom. In this situation, don't fill the location.
