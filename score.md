@@ -6,7 +6,7 @@
 
 It seems that there is no need to modify it later.
 
-And if you wonder the differences between GET and POST, GET automatically returns scores of the term whose lessons can be selected (sometimes it is not the current term, but the next term). POST returns the term that you specify in the params.
+And if you wonder the differences between GET and POST, GET returns nothing but the useful `__VIEWSTATE`. POST returns the term that you specify in the params.
 
 ## Different kinds of request
 
