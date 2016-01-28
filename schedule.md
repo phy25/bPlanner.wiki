@@ -16,7 +16,9 @@ Currently I am using `/[\x{00a0}\x{200b}\s]+/u` (syntax may be different in othe
 
 ## Table's null row
 
-In some situations, the schedule table will generate one null row under the title row. The program should correctly ignore this (before handling it, strip spaces using regex above).
+In some situations, the schedule table will generate one or more null row. The program should correctly ignore this (before handling it, strip spaces using regex above).
+
+> This may happen because the system is removing duplicate records. Thus in other APIs you may meet those "hidden" records, and the system may handle these situations differently in different sections.
 
 ## None-schedule lessons
 
